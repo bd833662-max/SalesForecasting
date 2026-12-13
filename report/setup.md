@@ -1,14 +1,16 @@
-# Project Setup – SalesForecasting
+# Proje Kurulumu – SalesForecasting
 
-## 1. Development Environment
+## 1. Geliştirme Ortamı
 
-- Operating System: Windows
-- Code Editor: Visual Studio Code
-- Programming Language: Python
-- Database Management System: PostgreSQL
-- User Interface: Streamlit
+- İşletim Sistemi: Windows
+- Kod Editörü: Visual Studio Code
+- Programlama Dili: Python
+- Veritabanı Yönetim Sistemi: PostgreSQL
+- Kullanıcı Arayüzü: Streamlit
 
-## 2. Python Libraries
+## 2. Python Kütüphaneleri
+
+Projede aşağıdaki Python kütüphaneleri kullanılmıştır:
 
 - pandas
 - numpy
@@ -17,19 +19,19 @@
 - python-dotenv
 - streamlit
 
-## 3. Machine Learning Algorithm
+## 3. Makine Öğrenmesi Algoritması
 
-Linear Regression was used to predict sales based on day, quantity, and unit price.
+Satış tahmini yapmak için Linear Regression (Doğrusal Regresyon) algoritması kullanılmıştır. Tahmin işlemi gün, miktar ve birim fiyat bilgilerine dayanmaktadır.
 
-## 4. Database Configuration
+## 4. Veritabanı Yapılandırması
 
-The project connects to a local PostgreSQL database named sales_forecasting.
+Proje, `sales_forecasting` adlı yerel PostgreSQL veritabanına bağlanmaktadır.
 
-Database access settings are stored in a .env file.
+Veritabanı bağlantı ayarları `.env` dosyasında saklanmaktadır.
 
-## 5. Software Versions
+## 5. Yazılım Sürümleri
+
 - Python: 3.15.2
 - PostgreSQL: 18.6
 - Streamlit: 1.68.0
 - Scikit-learn: 1.10.0
-
