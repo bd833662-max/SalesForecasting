@@ -1,28 +1,29 @@
-# Model Evaluation – SalesForecasting
+# Model Performansı ve Değerlendirme – SalesForecasting
 
-## 1. Machine Learning Algorithm
+## 1. Makine Öğrenmesi Algoritması
 
-The project uses Linear Regression to predict sales based on three input features:
-- Day of Month
-- Quantity
-- Unit Price
+Projede satışları tahmin etmek için Linear Regression algoritması kullanılmaktadır. Model üç girdi özelliğine dayanmaktadır:
 
-## 2. Training and Testing
+- Ayın günü (Day of Month)
+- Satış miktarı (Quantity)
+- Birim fiyat (Unit Price)
 
-The dataset was divided into training and testing sets using train_test_split.
+## 2. Eğitim ve Test
 
-The training set was used to train the Linear Regression model, while the testing set was used to evaluate its performance.
+Veri kümesi, train_test_split fonksiyonu kullanılarak eğitim ve test kümelerine ayrılmıştır.
 
-## 3. Performance Metric
+Eğitim kümesi Linear Regression modelini eğitmek için, test kümesi ise modelin performansını değerlendirmek için kullanılmıştır.
 
-Mean Absolute Error (MAE) was used to evaluate the model.
+## 3. Performans Ölçütü
 
-The measured MAE was 154.71.
+Modeli değerlendirmek için Mean Absolute Error (MAE) metriği kullanılmıştır.
 
-MAE represents the average absolute difference between actual sales values and predicted sales values. A lower MAE generally indicates better prediction performance.
+Ölçülen MAE değeri 154.71'dir.
 
-## 4. Results and Limitations
+MAE, gerçek satış değerleri ile modelin tahmin ettiği değerler arasındaki mutlak farkların ortalamasını ifade eder. Genel olarak daha düşük MAE değeri, daha düşük tahmin hatasına işaret eder.
 
-The model was successfully trained and tested.
+## 4. Sonuçlar ve Sınırlamalar
 
-However, the dataset contains only 37 valid records. Therefore, the evaluation result should be considered preliminary. Using a larger dataset may improve the reliability of the evaluation and the model's predictions.
+Model başarıyla eğitilmiş ve test edilmiştir.
+
+Bununla birlikte veri kümesinde yalnızca 37 geçerli kayıt bulunmaktadır. Bu nedenle değerlendirme sonucu ön değerlendirme olarak ele alınmalıdır. Daha büyük bir veri kümesi kullanılması, değerlendirme sonuçlarının güvenilirliğini ve modelin tahmin performansını artırabilir.

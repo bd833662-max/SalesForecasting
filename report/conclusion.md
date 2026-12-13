@@ -1,25 +1,25 @@
-# Conclusion – SalesForecasting
+# Sonuç ve Değerlendirme – SalesForecasting
 
-## 1. Project Summary
+## 1. Proje Özeti
 
-The SalesForecasting project uses PostgreSQL to store sales data and a Linear Regression model to predict sales.
+SalesForecasting projesinde satış verilerini saklamak için PostgreSQL, satış tahmini yapmak için ise Linear Regression modeli kullanılmıştır.
 
-## 2. Strengths
+## 2. Projenin Güçlü Yönleri
 
-- Sales data is stored in a relational database.
-- The application retrieves data using SQL queries.
-- Predictions are saved back into PostgreSQL.
-- Streamlit provides a simple user interface.
+- Satış verileri ilişkisel bir veritabanında saklanmaktadır.
+- Uygulama verileri SQL sorguları aracılığıyla veritabanından almaktadır.
+- Tahmin sonuçları tekrar PostgreSQL veritabanına kaydedilmektedir.
+- Streamlit kullanıcıya basit bir arayüz sunmaktadır.
 
-## 3. Limitations
+## 3. Sınırlamalar
 
-- The current dataset contains a limited number of sales records.
-- Prediction accuracy may improve with more historical data.
-- Linear Regression may not capture complex sales patterns.
+- Mevcut veri kümesinde sınırlı sayıda satış kaydı bulunmaktadır.
+- Daha fazla geçmiş satış verisi kullanılması tahmin performansını artırabilir.
+- Linear Regression karmaşık satış eğilimlerini her zaman yeterince temsil edemeyebilir.
 
-## 4. Future Improvements
+## 4. Gelecekte Yapılabilecek İyileştirmeler
 
-- Use a larger sales dataset.
-- Test additional machine learning algorithms.
-- Improve prediction accuracy.
-- Support larger amounts of sales data.
+- Daha büyük bir satış veri kümesi kullanmak.
+- Farklı makine öğrenmesi algoritmalarını denemek.
+- Tahmin performansını geliştirmek.
+- Sistemin daha büyük miktarda satış verisini desteklemesini sağlamak.

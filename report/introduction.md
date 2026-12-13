@@ -1,27 +1,27 @@
-# Introduction – SalesForecasting
+# Giriş – SalesForecasting
 
-## 1. Problem Statement
+## 1. Problem Tanımı
 
-Sales forecasting is an important task for businesses because it helps them estimate future sales and make better business decisions.
+Satış tahmini, işletmelerin gelecekteki satışları öngörmesine ve daha doğru iş kararları almasına yardımcı olduğu için önemli bir süreçtir.
 
-The SalesForecasting project aims to develop a system that predicts sales using historical sales data and machine learning techniques.
+SalesForecasting projesi, geçmiş satış verilerini ve makine öğrenmesi tekniklerini kullanarak satış tahmini yapan bir sistem geliştirmeyi amaçlamaktadır.
 
-## 2. Database Selection
+## 2. Veritabanı Seçimi
 
-PostgreSQL was selected as the database management system because it is a relational database that supports SQL queries and provides reliable data storage.
+Veritabanı yönetim sistemi olarak PostgreSQL seçilmiştir. PostgreSQL, SQL sorgularını destekleyen ilişkisel bir veritabanıdır ve güvenilir veri saklama olanağı sunar.
 
-In this project, PostgreSQL stores sales records and prediction results in separate tables.
+Bu projede PostgreSQL, satış kayıtlarını ve tahmin sonuçlarını ayrı tablolarda saklamaktadır.
 
-## 3. Project Objective
+## 3. Projenin Amacı
 
-The main objective is to integrate a machine learning model with a database.
+Projenin temel amacı, bir makine öğrenmesi modelini veritabanı ile entegre etmektir.
 
-The application retrieves historical sales data directly from PostgreSQL, processes the data, and uses a Linear Regression model to predict sales. The prediction results are then saved back into the database.
+Uygulama geçmiş satış verilerini doğrudan PostgreSQL veritabanından alır, verileri işler ve satış tahmini yapmak için Linear Regression modelini kullanır. Daha sonra tahmin sonuçları tekrar veritabanına kaydedilir.
 
-## 4. Research Question
+## 4. Araştırma Sorusu
 
-How can a machine learning model be integrated with a PostgreSQL database to retrieve historical sales data, predict sales, and store prediction results?
+Geçmiş satış verilerini almak, satış tahmini yapmak ve tahmin sonuçlarını saklamak amacıyla bir makine öğrenmesi modeli PostgreSQL veritabanı ile nasıl entegre edilebilir?
 
-## 5. Real-World Applications
+## 5. Gerçek Hayattaki Kullanım Alanları
 
-Sales forecasting can be useful in retail stores, supermarkets, e-commerce platforms, and other businesses that need to estimate future sales and plan their operations.
+Satış tahmini; perakende mağazalarında, süpermarketlerde, e-ticaret platformlarında ve gelecekteki satışları öngörerek operasyonlarını planlaması gereken diğer işletmelerde kullanılabilir.
